@@ -172,7 +172,7 @@ The suite fetches the application database from the device and displays it in an
 |---|---|
 | **#** | Application index number used for selection. |
 | **Name** | Display name of the application. |
-| **Bundle ID** | Unique CFBundleIdentifier (e.g., `telkomsel.mytelkomsel-dev`). |
+| **Bundle ID** | Unique CFBundleIdentifier (e.g., `example.myexample-dev`). |
 | **Version** | Short version and build number. |
 | **Type** | Category badge: `[User]`, `[Apple]`, or `[Jailbreak]`. |
 | **Size** | Disk footprint of the application bundle. |
